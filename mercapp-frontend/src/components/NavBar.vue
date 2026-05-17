@@ -23,6 +23,7 @@ const cartItemCount = computed(() => items.value.reduce((sum, i) => sum + i.quan
   padding: 1rem 2rem; background: #2c3e50; color: white;
 }
 .logo { font-size: 1.5rem; font-weight: bold; color: white; text-decoration: none; }
-.nav-links a { color: white; margin-left: 1.5rem; text-decoration: none; }
+.nav-links a { color: white; margin-left: 1.5rem; text-decoration: none; transition: color 0.3s; }
+.nav-links a:hover { color: #42b983; }
 .nav-links a.router-link-exact-active { border-bottom: 2px solid #42b983; }
 </style>

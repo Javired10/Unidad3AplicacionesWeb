@@ -64,6 +64,10 @@ function handleAddToCart(product) {
 
 <style scoped>
 .controls { display: flex; gap: 1rem; margin: 1rem 0; flex-wrap: wrap; }
+
+@media (max-width: 768px) {
+  .controls { flex-direction: column; }
+}
 .controls input, .controls select { padding: 0.5rem; border-radius: 4px; border: 1px solid #ccc; }
 .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem; }
 .empty { text-align: center; grid-column: 1/-1; }

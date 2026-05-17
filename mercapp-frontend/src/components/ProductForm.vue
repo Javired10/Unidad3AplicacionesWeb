@@ -88,5 +88,6 @@ function handleSubmit() {
 .field input, .field select, .field textarea { padding: 0.5rem; border: 1px solid #ddd; border-radius: 4px; }
 .error { color: #e74c3c; font-size: 0.9rem; }
 .submit-error { color: #e74c3c; margin-top: 0.5rem; }
-.btn.primary { background: #42b983; color: white; border: none; padding: 0.7rem 1.5rem; border-radius: 4px; cursor: pointer; }
+.btn.primary { background: #42b983; color: white; border: none; padding: 0.7rem 1.5rem; border-radius: 4px; cursor: pointer; transition: background 0.3s; }
+.btn.primary:hover { background: #359e6c; }
 </style>
